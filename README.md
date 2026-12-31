@@ -1,10 +1,25 @@
 # Life Admin
 
-An open-source design preview of a document review extension for Codex. This repository contains a one-page Next.js site, a rental walkthrough and four studies of a fictional home purchase. The extension, checkout and document processing are outside this release.
+Life Admin is an open-source prototype for reviewing and completing personal documents in Codex. This repository contains a browser prototype, a one-page Next.js website and earlier layout studies. The native Codex integration is still in design.
 
-## Walk through a rental application
+## Try the document flow
 
-Read [design.md](design.md) for the product and visual guidelines. Open [the interactive journey](docs/journey/index.html) in a browser after cloning the repo, or see the [journey map](docs/journey/map.png). Follow Alex from choosing records to checking income, reading a clause and revisiting a saved copy. This standalone study uses fictional records and holds edits in memory until reset or reload.
+From the repository root with Node.js 24 and the pinned pnpm version installed, run the following commands.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm --filter desk dev
+```
+
+Open the local URL printed by Vite. Choose **Try a sample document** to check Alex’s monthly pay against a fictional letter, review a notice clause and place a signature. **Finish** creates a separate PDF. Go to **Home** to find it under **Signed**.
+
+The prototype also accepts PDFs, JPGs, PNGs and direct HTTPS links when the source permits browser access. Use test documents and fictional signatures. All editing runs in your browser. Source suggestions and explanations are specific to the built-in example. Device history is opt-in and visible to anyone using the same browser profile. The prototype places visible signatures and does not issue certificates or submit forms.
+
+See [the design notes](design.md) and [four screens for phones](apps/desk/public/Life-Admin-Journey-iPhone.pdf). Run `pnpm --filter desk check-types` and `pnpm --filter desk build` to verify the workspace. Serve `apps/desk/dist` over HTTP to try the built version.
+
+## Earlier rental application study
+
+See [the original guidelines](docs/journey/first-study.md). Open [the interactive journey](docs/journey/index.html) in a browser after cloning the repo, or see the [journey map](docs/journey/map.png). Follow Alex from choosing records to checking income, reading a clause and revisiting a saved copy. This standalone study uses fictional records and holds edits in memory until reset or reload.
 
 ## Compare the home purchase layouts
 
@@ -39,6 +54,7 @@ pnpm --filter web start
 
 ## Workspaces and deployment
 
+- `apps/desk` contains the standalone React prototype, with PDF.js for viewing and pdf-lib for writing copies.
 - `apps/web` contains the Next.js App Router site, local fonts and the standalone prototype under `public/flow`.
 - `packages/ui` contains the shared React components. The other packages share ESLint and TypeScript configuration.
 - On Vercel select the Next.js preset and Node.js 24, set the root directory to `apps/web`, and include files outside the root directory to resolve workspace dependencies. Use the default framework build settings.

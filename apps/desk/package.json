@@ -1,0 +1,23 @@
+{
+  "name": "desk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "^5.5.207",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.5",
+    "typescript": "7.1.2",
+    "vite": "^8.0.0"
+  }
+}

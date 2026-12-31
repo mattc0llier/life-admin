@@ -1,0 +1,144 @@
+dialog.sig-dialog {
+  box-sizing: border-box;
+  width: min(420px, 100% - 24px);
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  color: #202020;
+  font:
+    14px/1.45 system-ui,
+    sans-serif;
+  background: #fff;
+  border: 1px solid #0001;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 12px 44px #0002;
+}
+.sig-dialog::backdrop {
+  background: #0004;
+}
+.sig-dialog h2 {
+  margin: 0;
+  font:
+    600 18px/1.3 system-ui,
+    sans-serif;
+}
+.sig-dialog p {
+  font-size: 13px;
+  margin: 6px 0 0;
+  color: #646464;
+  overflow-wrap: anywhere;
+}
+.sig-tools,
+.sig-switch,
+.sig-actions {
+  display: flex;
+  align-items: center;
+}
+.sig-tools {
+  justify-content: space-between;
+  margin: 18px 0 12px;
+}
+.sig-switch {
+  padding: 3px;
+  border-radius: 10px;
+  background: #f2f2f2;
+}
+.sig-switch label {
+  position: relative;
+  cursor: pointer;
+}
+.sig-switch input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.sig-switch span {
+  display: block;
+  padding: 6px 16px;
+  font-weight: 500;
+  border-radius: 7px;
+}
+.sig-switch input:checked + span {
+  background: white;
+  box-shadow: 0 1px 3px #0002;
+}
+.sig-switch input:focus-visible + span,
+.sig-dialog :focus-visible {
+  outline: 2px solid #333;
+  outline-offset: 2px;
+}
+.sig-name {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 9px 12px;
+  font: inherit;
+  font-size: 16px;
+  border: 1px solid #d3d3d3;
+  border-radius: 10px;
+  color: inherit;
+  background: white;
+}
+.sig-surface {
+  position: relative;
+  border-radius: 10px;
+  border: 1px solid #d3d3d3;
+  overflow: hidden;
+  user-select: none;
+}
+.sig-surface canvas:not([hidden]) {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.sig-surface canvas:first-child {
+  touch-action: none;
+  cursor: crosshair;
+}
+.sig-surface span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #737373;
+  pointer-events: none;
+}
+.sig-dialog button {
+  font: inherit;
+  font-weight: 500;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 10px;
+}
+.sig-dialog button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+.sig-dialog button:enabled:hover {
+  background: #f4f4f4;
+}
+.sig-actions {
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+.sig-actions button {
+  padding: 10px 14px;
+}
+.sig-actions button:last-child {
+  background: #1c1c1c;
+  color: white;
+}
+.sig-actions button:last-child:enabled:hover {
+  background: #383838;
+}
+@media (max-width: 360px) {
+  dialog.sig-dialog {
+    padding: 16px;
+  }
+}
