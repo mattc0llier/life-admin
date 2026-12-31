@@ -328,6 +328,7 @@ function render(resetFocus = false) {
   $("#map-link").innerHTML = icon("map") + " Journey map";
   $("#map-link").hidden = key === "map";
   main.innerHTML = views[key]();
+  $(".tools").hidden = false;
   if (resetFocus) {
     main.focus({ preventScroll: true });
     window.scrollTo(0, 0);

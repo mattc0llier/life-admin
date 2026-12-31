@@ -1220,3 +1220,32 @@ dialog .primary {
     max-width: 65px;
   }
 }
+
+/* Mail and file previews can render the whole journey without running scripts. */
+.static-journey {
+  max-width: 470px;
+  margin: 0 auto;
+  padding: 28px 16px;
+}
+.static-journey h1 {
+  font-size: 42px;
+}
+.static-journey h2 {
+  font-size: 32px;
+  color: var(--wine);
+}
+.static-journey p {
+  margin-top: 10px;
+}
+.static-journey figure {
+  border-top: 1px solid var(--line);
+  margin: 28px 0 0;
+  padding-top: 22px;
+}
+.static-journey img {
+  display: block;
+  margin-top: 16px;
+  border: 1px solid var(--line);
+  width: 100%;
+  height: auto;
+}
