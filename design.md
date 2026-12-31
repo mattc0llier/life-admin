@@ -66,7 +66,7 @@ Use **Margin** with the **Index** mark. The [three stacked tabs](apps/web/public
 | Canvas         | `#FAF9F5` | Application register, navigation and marketing page        |
 | Rule           | `#D7D0C6` | Quiet separators between related rows                      |
 
-**Typography.** Use locally bundled [Instrument Serif and Inter](apps/web/public/fonts). Set view titles in Instrument Serif at 42–68 px and section headings at 26–40 px. Use Inter at 15–17 px for explanations, 14 px for controls and 13 px for secondary information. Use tabular figures for amounts. Keep currency and value on the same line. Respect the typography of the actual source. The sample lease uses a conventional 19 px document serif.
+**Typography.** Set journey titles in [Source Serif 4](apps/web/public/fonts) Semibold (600) at 34–58 px. Use 22–36 px for section headings. Balance multi-line titles and set the optical size to 30 to keep fine strokes visible on phones. Keep Instrument Serif in the wordmark. Use Inter at 15–17 px for explanations, 14 px for controls and 13 px for secondary information. Use tabular figures for amounts. Keep currency and value on the same line. Respect the typography of the actual source. The sample lease uses a conventional 19 px document serif.
 
 **Layout.** Start with an 8 px spacing rhythm. Give a paper page a fine rule, square corners and a quiet shadow. Keep lists flat and actions close to the relevant decision. Use a 5 px radius for primary buttons and a minimum height of 48 px. The register’s illustration helps distinguish the selected property. Keep illustrations out of the recipient’s file. Avoid extra badges, decorative numbers, repeated labels and claims about speed or accuracy.
 

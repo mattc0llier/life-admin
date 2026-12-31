@@ -45,4 +45,4 @@ pnpm --filter web start
 
 ## Credits and licence
 
-Based on the [official Vercel Turborepo basic starter](https://github.com/vercel/turborepo/tree/5398129dc4d246e3bcadab0a606509a68a35e168/examples/basic). The code is [MIT licensed](LICENSE). Inter and Instrument Serif are distributed under the SIL Open Font License. The [font notices](apps/web/public/fonts) also apply to the Latin subsets embedded in the prototype.
+Based on the [official Vercel Turborepo basic starter](https://github.com/vercel/turborepo/tree/5398129dc4d246e3bcadab0a606509a68a35e168/examples/basic). The code is [MIT licensed](LICENSE). Inter, Instrument Serif and Source Serif 4 are distributed under the SIL Open Font License. The [font notices](apps/web/public/fonts) also apply to the Latin subsets embedded in the prototype.
