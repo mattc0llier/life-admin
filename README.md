@@ -1,8 +1,12 @@
 # Life Admin
 
-An open-source design preview of a document review extension for Codex. This repository contains a one-page Next.js marketing site and four interactive studies of the same fictional home purchase. The extension, checkout and document processing are outside this release.
+An open-source design preview of a document review extension for Codex. This repository contains a one-page Next.js site, a rental walkthrough and four studies of a fictional home purchase. The extension, checkout and document processing are outside this release.
 
-## Try the review
+## Walk through a rental application
+
+Read [design.md](design.md) for the product and visual guidelines. Open [the interactive journey](docs/journey/index.html) in a browser after cloning the repo, or see the [journey map](docs/journey/map.png). Follow Alex from choosing records to checking income, reading a clause and revisiting a saved copy. This standalone study uses fictional records and holds edits in memory until reset or reload.
+
+## Compare the home purchase layouts
 
 Open [the standalone HTML file](apps/web/public/flow/index.html) in a browser after cloning the repo. No setup or network access is needed for this file. Choose an answer about the £10,000 transfer and switch views to see it carried through to the draft. Reset the demo to compare a different answer. Everything stays in memory.
 
